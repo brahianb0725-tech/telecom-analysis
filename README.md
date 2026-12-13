@@ -57,7 +57,7 @@ Integrar y limpiar tres fuentes de datos, construir un perfil de uso por cliente
 
 1. Entra a [colab.research.google.com](https://colab.research.google.com).
 2. Elige **File → Open notebook → GitHub** y pega la dirección de este repositorio.
-3. Abre `notebooks/analisis_connectatel.ipynb`.
+3. Abre 'S7 Version-Estudiante-Project-ConnectaTel.ipynb'
 4. Sube los tres archivos CSV desde el panel de archivos de Colab (icono de carpeta).
 5. Ajusta las rutas de carga (ver la nota de abajo) y ejecuta **Runtime → Run all**.
 
